@@ -6,7 +6,7 @@ WebAssembly 周报内容由 WebAssembly 社区贡献者共同收集和整理，�
 
 ## 第 04 期
 
-第 04 期内容征集中，请到 [第 04 期内容征集](https://github.com/WebAssembly-cn/weekly/issues/1) 投递。
+第 04 期内容征集中，请到 [第 04 期内容征集](https://github.com/WebAssembly-cn/weekly/issues/2) 投递。
 
 ## 第 03 期
 
