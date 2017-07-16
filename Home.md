@@ -4,9 +4,18 @@
 
 WebAssembly 周报内容由 WebAssembly 社区贡献者共同收集和整理，每个人都可以参与，期待更多人的参与。
 
+## 第 04 期
+
+第 04 期内容征集中，请到 [第 04 期内容征集](https://github.com/WebAssembly-cn/weekly/issues/1) 投递。
+
 ## 第 03 期
 
-第 03 期内容征集中，请到 [第 03 期内容征集](https://github.com/WebAssembly-cn/weekly/issues/1) 投递。
+ - 实践通过 WebAssembly 优化页面最耗性能的操作进而取得巨大的性能提升。[https://hackernoon.com/screamin-speed-with-webassembly-b30fac90cd92](https://hackernoon.com/screamin-speed-with-webassembly-b30fac90cd92)
+ - 【视频】Mozilla 的工程师揭秘 WebAssembly 的工作原理，如何开发出来的。[https://youtu.be/o52_5qAJhNg](https://youtu.be/o52_5qAJhNg), [https://research.mozilla.org/webassembly/](https://research.mozilla.org/webassembly/)
+ - WebSight 是一个 WebAssembly web app. [https://github.com/Web-Sight/WebSight](https://github.com/Web-Sight/WebSight)
+ - 【视频】WebAssembly in Action. [https://youtu.be/fK5UNigc7v0](https://youtu.be/fK5UNigc7v0), [https://mafintosh.github.io/webassembly-in-action-talk/](https://mafintosh.github.io/webassembly-in-action-talk/)
+ - 【视频】WebAssembly - 镜之边缘。[https://youtu.be/Mymrba5Kyb8](https://youtu.be/Mymrba5Kyb8)
+ - Speedy.js 能帮你把 JS 项目编成 WebAssembly 进而达到优化和加速的目的。[https://github.com/MichaReiser/speedy.js](https://github.com/MichaReiser/speedy.js)
 
 ## 第 02 期
 
