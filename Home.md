@@ -4,9 +4,18 @@
 
 WebAssembly 周报内容由 WebAssembly 社区贡献者共同收集和整理，每个人都可以参与，期待更多人的参与。
 
-## 第 04 期
+## 第 05 期
 
-第 04 期内容征集中，请到 [第 04 期内容征集](https://github.com/WebAssembly-cn/weekly/issues/2) 投递。
+第 05 期内容征集中，请到 [第 04 期内容征集](https://github.com/WebAssembly-cn/weekly/issues/3) 投递。
+
+## 第 04 期
+ - 使用WebAssembly+FFmpeg实现前端转码（[上](https://zhuanlan.zhihu.com/p/27874253)）（[下](https://zhuanlan.zhihu.com/p/27910351)）。
+ - [WebAssembly Explorer](https://mbebenita.github.io/WasmExplorer/), 一个可以在线把玩 WebAssembly 的工具，主要写 C++。
+ - [本教程](https://hackernoon.com/write-and-run-webassembly-in-your-browser-today-77b39c92ead0)实践使用 WasmFiddle 不需要下载任何依赖，在浏览器里写 WebAssembly 。
+ - WebAssembly 会让 App Store 消亡吗? [听听本文作者阐述自己观点](https://hackernoon.com/webassembly-the-death-of-the-app-store-c9bc3f9557c8)。
+ - [WebAssembly：解决 JavaScript 痼疾的一颗银弹？](https://mp.weixin.qq.com/s/14vlbBHwEj4fLHE88ql8Xw)。.HTML5 3D 引擎白鹭引擎的开发者从经验的角度阐述 WebAssembly 适合大量密集计算、并且无需频繁与 JavaScript 及 DOM 进行数据通讯的场景。比如游戏渲染引擎、物理引擎、图像音频视频处理编辑、加密算法等的缘由。
+ - WebAssembly 图文原理解析三部曲教程之[创建 WebAssembly module 实例](https://hacks.mozilla.org/2017/07/creating-a-webassembly-module-instance-with-javascript/)，[WebAssembly 的内存处理以及为何比你想的要安全](https://hacks.mozilla.org/2017/07/memory-in-webassembly-and-why-its-safer-than-you-think/)，[什么是 WebAssembly table imports](https://hacks.mozilla.org/2017/07/webassembly-table-imports-what-are-they/)。
+ - [WebAssembly 乃及时雨: JavaScript 构建大型项目的思考](https://www.sitepoint.com/webassembly-is-overdue-javascript-for-large-projects/)。来自  Auth0 的工程师透过 JavaScript 发展的历史，语言的利弊，开发大型项目的经验总结，归纳 WebAssembly 为大型项目的构建决绝了那些问题。
 
 ## 第 03 期
 
