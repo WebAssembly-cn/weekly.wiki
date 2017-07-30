@@ -4,9 +4,12 @@
 
 WebAssembly 周报内容由 WebAssembly 社区贡献者共同收集和整理，每个人都可以参与，期待更多人的参与。
 
-## 第 05 期
+## 第 06 期
 
-第 05 期内容征集中，请到 [第 04 期内容征集](https://github.com/WebAssembly-cn/weekly/issues/3) 投递。
+第 06 期内容征集中，请到 [第 06 期内容征集](https://github.com/WebAssembly-cn/weekly/issues/4) 投递。
+
+## 第 05 期
+前往[WebAssembly 周报 05 期]( https://www.wasmrocks.com/post/80)查看。
 
 ## 第 04 期
  - 使用WebAssembly+FFmpeg实现前端转码（[上](https://zhuanlan.zhihu.com/p/27874253)）（[下](https://zhuanlan.zhihu.com/p/27910351)）。
