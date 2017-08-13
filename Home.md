@@ -4,12 +4,15 @@
 
 WebAssembly 周报内容由 WebAssembly 社区贡献者共同收集和整理，每个人都可以参与，期待更多人的参与。
 
-## 第 07 期
+## 下期
 
-第 07 期内容征集中，请到 [第 07 期内容征集](https://github.com/WebAssembly-cn/weekly/issues/5) 投递。
+下期内容征集中，请投递到 [最新开的 issue](https://github.com/WebAssembly-cn/weekly/issues) 里。
+
+## 第 07 期
+前往[WebAssembly 周报 07 期](https://www.wasmrocks.com/post/113)查看。
 
 ## 第 06 期
-前往[WebAssembly 周报 06 期]查看。
+前往[WebAssembly 周报 06 期](https://www.wasmrocks.com/post/100)查看。
 
 ## 第 05 期
 前往[WebAssembly 周报 05 期]( https://www.wasmrocks.com/post/80)查看。
