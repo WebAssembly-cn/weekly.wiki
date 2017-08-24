@@ -8,6 +8,9 @@ WebAssembly 周报内容由 WebAssembly 社区贡献者共同收集和整理，�
 
 下期内容征集中，请投递到 [最新开的 issue](https://github.com/WebAssembly-cn/weekly/issues) 里。
 
+## 第 08 期
+前往[WebAssembly 周报 08 期](https://www.wasmrocks.com/post/132)查看。
+
 ## 第 07 期
 前往[WebAssembly 周报 07 期](https://www.wasmrocks.com/post/113)查看。
 
